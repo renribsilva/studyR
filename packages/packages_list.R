@@ -6,3 +6,6 @@ user_pkgs <- ip[!ip[, "Priority"] %in% c("base", "recommended"), ]
 
 # Mostra apenas os nomes
 rownames(user_pkgs)
+
+# Lista os pacotes instaldos por LIB
+installed.packages()[, c("Package", "LibPath")]
